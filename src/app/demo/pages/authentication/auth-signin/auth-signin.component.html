@@ -1,0 +1,38 @@
+<div class="auth-wrapper">
+  <div class="auth-content text-center">
+    <img src="assets/images/logo.png" alt="" class="img-fluid mb-4" width="50%">
+    <div class="card borderless">
+      <div class="row align-items-center text-center" [formGroup]="loginForm">
+        <div class="col-md-12">
+          <div class="card-body">
+            <h4 class="mb-3 f-w-400">Signin</h4>
+            <div class="input-group mb-3">
+              <input type="email" class="form-control" formControlName="username" placeholder="Email address">
+            </div>
+            <div class="input-group mb-4">
+              <input type="password" class="form-control" formControlName="password" placeholder="Password">
+              <i class="fa" [ngClass]="showPassword ? 'fa-eye-slash' : 'fa-eye'" (click)="showPassword = !showPassword"
+                style="position: absolute; top: 50%; right: 10px; transform: translateY(-50%); cursor: pointer;">
+              </i>
+            </div>
+            <!-- <div class="form-group text-left mt-2">
+              <div class="checkbox checkbox-primary d-inline">
+                <input type="checkbox" name="checkbox-fill-1" id="checkbox-fill-a1" checked="">
+                <label for="checkbox-fill-a1" class="cr"> Save credentials</label>
+              </div>
+            </div> -->
+            <button class="btn btn-block btn-primary mb-4" (click)="onLogin()">Signin</button>
+            <div class="d-flex justify-content-between">
+              <a href="#!" class="small text-muted fw-bold">Terms of use</a>
+              <a href="#!" class="small text-muted fw-bold">Privacy policy</a>
+            </div>
+            <!-- <p class="mb-2 text-muted">Forgot password? <a [routerLink]="['/auth/reset-password']"
+                class="f-w-400">Reset</a></p> -->
+            <!-- <p class="mb-0 text-muted">Don’t have an account? <a [routerLink]="['/auth/signup']"
+                class="f-w-400">Signup</a></p> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
